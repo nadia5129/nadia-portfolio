@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nadia Ivanishchuk | Portfolio</title>
+  <link rel="stylesheet" href="styles/styles.css">
+   <link rel="icon" type="image/png" href="images/favicon.png">
+</head>
+
+<body>
+
+  <header class="container">
+    <nav class="nav">
+      <a class="brand" href="#top">
+        <span class="brand-badge">NI</span>
+        Nadia Ivanishchuk
+      </a>
+
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <h1>
+          I build <span style="background: linear-gradient(135deg, var(--accent), var(--accent2)); -webkit-background-clip: text; background-clip:text; color: transparent;">
+          polished web applications</span>
+          with clean UI and real backend logic.
+        </h1>
+
+        <p class="muted">
+          Software Development student at Green River College.  
+          Healthcare background → transitioning into full-stack development.
+        </p>
+
+        <div class="btn-row">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Contact Me</a>
+        </div>
+
+        <div class="links">
+          <a href="https://github.com/nadia5129" target="_blank">GitHub</a>
+          <span>•</span>
+          <a href="#">LinkedIn</a>
+          <span>•</span>
+          <a href="#">Resume</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <span class="badge">Currently Building</span>
+        <h3>Matcha Cat Café</h3>
+        <p class="muted">
+          Node + Express app with reservations and menu ordering system.
+        </p>
+        <h3>Enemy Chasing GBA Butano Game</h3>
+        <p class="muted">
+          C++ and Butano engine game.
+        </p>
+        <div class="mini-tags">
+          <span>Node</span>
+          <span>Express</span>
+          <span>EJS</span>
+          <span>CSS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <p class="muted">Grouped by development focus.</p>
+
+      <!-- HTML Websites -->
+      <div class="project-group">
+        <h3 class="group-title">HTML Websites</h3>
+        <div class="grid">
+
+          <article class="card">
+            <div class="thumb">Preview</div>
+            <h3>Personal Resume Site</h3>
+            <p class="muted">
+              Static responsive website built with semantic HTML and modern CSS.
+            </p>
+            <div class="card-links">
+              <a href="#">Live</a>
+              <a href="#">GitHub</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- FORM APPLICATIONS -->
+      <div class="project-group">
+        <h3 class="group-title">Form Applications (Node / EJS)</h3>
+        <div class="grid">
+
+          <article class="card">
+            <div class="thumb">Preview</div>
+            <h3>Ice Cream Order App</h3>
+            <p class="muted">
+              Form validation, confirmation page rendering, and admin dashboard with DataTables.
+            </p>
+            <div class="card-links">
+              <a href="#">Live</a>
+              <a href="#">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">Preview</div>
+            <h3>Matcha Cat Café</h3>
+            <p class="muted">
+              Reservation and ordering system using Express routing and EJS templates.
+            </p>
+            <div class="card-links">
+              <a href="#">Live</a>
+              <a href="#">GitHub</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- GAMES -->
+      <div class="project-group">
+        <h3 class="group-title">Games (C++ / GBA)</h3>
+        <div class="grid">
+
+          <article class="card">
+            <div class="thumb"> <img src="images/GIF.gif" alt="Butano Duck Treasure Hunt Game Demo" class="thumb-img"></div>
+            
+            <h3>GBA Game – Butano Duck Treasure Hunt</h3>
+            <p class="muted">
+              Built using C++ and the Butano engine.  
+              Custom sprite handling, collision logic, and game loop structure.
+            </p>
+            <div class="card-links">
+              <a href="https://nadia5129.github.io/collectathon/">Play</a>
+              <a href="https://github.com/nadia5129/collectathon.git">GitHub</a>
+            </div>
+          </article>
+
+      <article class="card">
+      <div class="thumb">
+      <img src="images/demo.gif" alt="Butano Kangaroo Game Demo" class="thumb-img">
+      </div>
+
+      <h3>GBA Game – Butano Kangaroo Outback</h3>
+      <p class="muted">
+      Built using C++ and the Butano engine.
+      Custom sprite handling, collision logic, and game loop structure.
+       </p>
+
+    <div class="card-links">
+      <a href="https://nadia5129.github.io/bouncers/">Play</a>
+      <a href="https://github.com/nadia5129/bouncers.git">GitHub</a>
+    </div>
+  </article>
+
+        </div>
+      </div>
+
+      <!-- DATA / FULL STACK -->
+      <div class="project-group">
+        <h3 class="group-title">Data / Full Stack</h3>
+        <div class="grid">
+
+          <article class="card">
+            <div class="thumb"><img src="images/pdga.png" alt="PDGA Disc Golf Website Demo" class="thumb-img"></div>
+            <h3>PDGA Disc Golf Website</h3>
+            <p class="muted">
+              Dynamic PHP + MySQL site displaying tournament results and player statistics.
+            </p>
+            <div class="card-links">
+              <a href="http://143.198.153.190/pdga/USDGC/landing.php">Live</a>
+              <a href="#">GitHub</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+    </section>
+
+    <!-- SKILLS SECTION-->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="pill-row">
+        <span class="pill">JavaScript</span>
+        <span class="pill">Node.js</span>
+        <span class="pill">Express</span>
+        <span class="pill">HTML/CSS</span>
+        <span class="pill">PHP</span>
+        <span class="pill">SQL</span>
+        <span class="pill">C++</span>
+        <span class="pill">Git/GitHub</span>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>
+        I’m currently pursuing a Bachelor of Applied Science in Information Technology – Software Development.  
+        With a healthcare background in ophthalmology, I bring strong attention to detail and workflow thinking into my software projects.
+      </p>
+      <p class="muted">
+        I enjoy building projects that combine clean UI design with backend logic and structured data.
+      </p>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="contact-card">
+        <div>
+          <div class="label">Email</div>
+          <a href="mailto:your@email.com">nadiaivanishchuk@gmail.com</a>
+        </div>
+        <div>
+          <div class="label">GitHub</div>
+          <a href="https://github.com/nadia5129">github.com/nadia5129</a>
+        </div>
+        <div>
+          <div class="label">LinkedIn</div>
+          <a href="https://www.linkedin.com/in/nadiaivan5129/">https://www.linkedin.com/in/nadiaivan5129/</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      © <span id="year"></span> Nadia Ivanishchuk
+    </footer>
+
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
